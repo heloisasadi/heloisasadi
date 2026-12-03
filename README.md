@@ -5,7 +5,7 @@ heloisa-sadi-barbosa-1476b9307" target="_blank"><img loading="lazy" src="https:/
 </div>
 ## Estou aprendendo
 <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40"/>  
-Tenho 18 anos, sou de Goiânia e sou apaixonada por tecnologias e progamação, amo animais e ainda estou estudando Análise e Desenvolvimento de sistemas.❤
+Tenho 19 anos, sou de Goiânia e sou apaixonada por tecnologias e progamação, amo animais e ainda estou estudando Análise e Desenvolvimento de sistemas.❤
 
 <img style="display: block;-webkit-user-select: none;margin: auto;background-color: hsl(0, 0%, 90%);" src="https://user-images.githubusercontent.com/74038190/218265814-3084a4ba-809c-4135-afc0-8685d0f634b3.gif">
 
